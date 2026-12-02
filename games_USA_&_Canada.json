@@ -506,6 +506,34 @@
             "date": "2026-12-01",
             "league": "Estados Unidos e Canadá",
             "leagueId": 1,
+            "homeTeamName": "Anaheim",
+            "homeTeamId": 12,
+            "homeTeamAbbr": "",
+            "awayTeamName": "Minnesota",
+            "awayTeamId": 32,
+            "awayTeamAbbr": "",
+            "homeGoals": 4,
+            "awayGoals": 5,
+            "isOT": true
+        },
+        {
+            "date": "2026-12-01",
+            "league": "Estados Unidos e Canadá",
+            "leagueId": 1,
+            "homeTeamName": "Los Angeles",
+            "homeTeamId": 10,
+            "homeTeamAbbr": "",
+            "awayTeamName": "Las Vegas",
+            "awayTeamId": 17,
+            "awayTeamAbbr": "",
+            "homeGoals": 4,
+            "awayGoals": 3,
+            "isOT": true
+        },
+        {
+            "date": "2026-12-01",
+            "league": "Estados Unidos e Canadá",
+            "leagueId": 1,
             "homeTeamName": "Detroit",
             "homeTeamId": 19,
             "homeTeamAbbr": "",
@@ -18841,34 +18869,6 @@
             "homeGoals": 2,
             "awayGoals": 3,
             "isOT": true
-        },
-        {
-            "date": "2025-12-06",
-            "league": "Estados Unidos e Canadá",
-            "leagueId": 1,
-            "homeTeamName": "Los Angeles",
-            "homeTeamId": 10,
-            "homeTeamAbbr": "",
-            "awayTeamName": "Chicago",
-            "awayTeamId": 20,
-            "awayTeamAbbr": "",
-            "homeGoals": 6,
-            "awayGoals": 0,
-            "isOT": false
-        },
-        {
-            "date": "2025-12-06",
-            "league": "Estados Unidos e Canadá",
-            "leagueId": 1,
-            "homeTeamName": "Carolina",
-            "homeTeamId": 29,
-            "homeTeamAbbr": "",
-            "awayTeamName": "Nashville",
-            "awayTeamId": 11,
-            "awayTeamAbbr": "",
-            "homeGoals": 6,
-            "awayGoals": 3,
-            "isOT": false
         }
     ]
 }
